@@ -34,7 +34,7 @@
 
 ## VIEW
 ### Rails
-- dyla2/config/routes.rb should only have a single `root 'welcome/index'` entry (it already has this actually)
+- dyla2/config/routes.rb should have routes for the gamedeck, deck, card resources (JSON readonly GET requests), because our Ember will call the server for decks/cards
 ### Ember
 - Single page app (SPA) using Emberjs
 - Emberjs comes with route handling functions/framework; see http://emberjs.com/guides/routing/ for a reference, but the TODO app tutorial is already pretty solid on this
