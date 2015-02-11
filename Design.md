@@ -189,9 +189,9 @@ If fighting zombies, your Attack must exceed the zombies value.  If successful, 
 
 Find items:  
 If you find items from a location, an item card is drawn for each.  The odds of the draw are as follows:
- - 50% chance of finding an item of the same location type
- - 30% chance of finding an item of "All" location type
- - 10% chance of finding an item of each of the remaining 2 types.
+ - 3/6 chance of finding an item of the same location type
+ - 1/6 chance of finding an item of "All" location type
+ - 1/6 chance of finding an item of each of the remaining 2 types.
 
 Complete location:  
 Upon completing an exploration of any location, immediately replace it with the next location card.  It is possible to spend all actions searching through consecutive locations in a single deck.
