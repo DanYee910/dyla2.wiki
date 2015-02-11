@@ -3,12 +3,12 @@
 # Story:
 - There is a viral zombie outbreak in “the city”. Distrust of government, misleading rumors, and sensational journalism leads to a breakdown of social order and widespread infection.
 - Water and electricity has stopped, store shelves are empty, and people flee the city in droves.
-- Once evacuated the policy shifts to containment. Anyone attempting to escape the city through the 10 mile barren killzone will be shot on sight, and the seas are patrolled.  Escape is no longer an option.
+- Evacuation attempts stop and the city is quarantined. Anyone attempting to escape the city through the 10 mile barren killzone will be shot on sight, and the seas are patrolled.  Escape is no longer an option.
 - You have taken shelter on an “island” in the middle of the city's urban park
 - It is isolated so you have escaped the zombies unnoticed, and you have barricaded or destroyed the small bridges connecting you to the rest of the city.
 - You have located a couple of small barges and boats to enable you to travel across the water and reach the city.
 - Though safe, you are ill equipped and winter approaches.
-- Your main objective is to survive and prepare for the coming winter.  Stay sane, build shelter, and stockpile supplies.
+- Your main objective is to survive and prepare for the coming winter.  Stay sane, build shelter, and stockpile supplies.  Maybe you'll survive long enough to see this whole thing blow over, right?
 - You lead a small camp of survivors.  Some must be left behind to tend to camp needs, the remainder must venture out and obtain much needed supplies to keep everyone going.
 
 ## Camp attributes
@@ -138,6 +138,7 @@ Wiring             True     5        Rare Material: -2     Shelter: +1
 ```
 
 # Setup
+You start the game with little more than tents and the clothes on your backs.
 ### Starting Attributes
 **Camp**
 ```
@@ -205,9 +206,25 @@ Select any items you wish to discard, they will have no effect.  When finished, 
 
 ### End turn
 
-1. Any of end of turn effects resolve
+1. Any end of turn effects resolve
 2. Check Win/Lose.
 
 **Win/lose condition:**
 Morale, Food, and Shelter must ALL reach the victory threshold(**15**) before the last turn of the game.
 If any of the 3 reach 0 at any point, you are doing really bad and auto lose.
+
+**Final Score**
+How good at surviving are you?  The sum total of(which will be incremented throughout playing the game):  
+```
+Zombies killed
+items found
+2pt per recipes crafted
+3pt per morale over 15
+3pt per food over 15
+3pt shelter over 15
+tools
+3pt per Find food
+1pt per 4 common materials left
+1pt per 2 uncommon materials left
+rare materials left
+```
